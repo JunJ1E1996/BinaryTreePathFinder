@@ -10,6 +10,8 @@
 * `左`：移動到 left child
 * `右`：移動到 right child
 
+支援使用者輸入config，提升程式彈性
+
 ---
 
 ## 專案結構
